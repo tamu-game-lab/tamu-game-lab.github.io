@@ -1,0 +1,22 @@
+Model: gaze-estimation-adas-0002.onnx
+Origin: Intel OpenVINO Open Model Zoo (gaze-estimation-adas-0002)
+ONNX conversion: PINTO Model Zoo (091_gaze-estimation-adas-0002)
+SHA-256: f8f13707401547c7c5e146ba22da1bd6ada00f47ebf347be6d97c5acfaf4c2bd
+Size: 7,547,333 bytes
+Scope: Island Games only (games-only non-diagnostic play_fit cursor). Never loaded by clinical exams.
+
+License: Apache License, Version 2.0
+
+Copyright (c) Intel Corporation
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+    http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.

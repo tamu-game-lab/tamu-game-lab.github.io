@@ -1,0 +1,9 @@
+{
+  "bundledAtUtc": "2026-12-22T03:35:00.000Z",
+  "offlineReady": true,
+  "faceModel": "/models/face_landmarker.task",
+  "handModel": "/models/hand_landmarker.task",
+  "gazeModel": "/models/gaze-estimation-adas-0002.onnx",
+  "gazeModelSha256": "f8f13707401547c7c5e146ba22da1bd6ada00f47ebf347be6d97c5acfaf4c2bd",
+  "wasmBase": "/models/wasm"
+}
